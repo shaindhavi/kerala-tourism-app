@@ -40,3 +40,24 @@
 .read-the-docs {
   color: #888;
 }
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 2px solid #eee;
+}
+
+.navbar-logo {
+  height: 50px;   /* adjust as needed */
+  margin-right: 15px;
+}
+
+.navbar-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2E8B57; /* Kerala green */
+  
+}
+
